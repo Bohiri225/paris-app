@@ -1,0 +1,882 @@
+{
+"10749": {
+"nom": "Dutch Johan Cruyff Shield",
+"slug": "ned.supercup"
+},
+"10872": {
+"nom": "Brazilian Campeonato Mineiro",
+"slug": "bra.camp.mineiro"
+},
+"11108": {
+"nom": "Emirates Cup",
+"slug": "friendly.emirates_cup"
+},
+"17893": {
+"nom": "Mexican Campeon de Campeones",
+"slug": "mex.campeon"
+},
+"17915": {
+"nom": "UEFA Women's European Championship",
+"slug": "uefa.weuro"
+},
+"17929": {
+"nom": "Trofeo Joan Gamper",
+"slug": "esp.joan_gamper"
+},
+"17931": {
+"nom": "Japanese J.League World Challenge",
+"slug": "jpn.world_challenge"
+},
+"18000": {
+"nom": "CAF Confederation Cup",
+"slug": "caf.confed"
+},
+"18481": {
+"nom": "English EFL Trophy",
+"slug": "eng.trophy"
+},
+"18505": {
+"nom": "Indian Football League",
+"slug": "ind.2"
+},
+"18771": {
+"nom": "Campeones Cup",
+"slug": "campeones.cup"
+},
+"18914": {
+"nom": "SAFF Championship",
+"slug": "afc.saff.championship"
+},
+"18969": {
+"nom": "Concacaf W Championship",
+"slug": "concacaf.womens.championship"
+},
+"18992": {
+"nom": "Australian A-League Women",
+"slug": "aus.w.1"
+},
+"19112": {
+"nom": "Colombian Superliga",
+"slug": "col.superliga"
+},
+"19264": {
+"nom": "Argentine Copa de la Superliga",
+"slug": "arg.copa_de_la_superliga"
+},
+"19267": {
+"nom": "Concacaf Nations League",
+"slug": "concacaf.nations.league"
+},
+"19425": {
+"nom": "Leagues Cup",
+"slug": "concacaf.leagues.cup"
+},
+"19483": {
+"nom": "UEFA Women's Champions League",
+"slug": "uefa.wchampions"
+},
+"19705": {
+"nom": "Argentine Trofeo de Campeones",
+"slug": "arg.trofeo_de_la_campeones"
+},
+"19721": {
+"nom": "Brazilian Supercopa Rei",
+"slug": "bra.supercopa_do_brazil"
+},
+"19725": {
+"nom": "Non-FIFA Friendly",
+"slug": "nonfifa"
+},
+"19727": {
+"nom": "CONMEBOL Pre-Olympic Tournament",
+"slug": "fifa.conmebol.olympicsq"
+},
+"19728": {
+"nom": "HerLENS Cup",
+"slug": "fifa.shebelieves"
+},
+"19778": {
+"nom": "Concacaf Gold Cup Qualifying",
+"slug": "concacaf.gold_qual"
+},
+"19831": {
+"nom": "Men's Olympic Qualifying Playoff",
+"slug": "fifa.concacaf.olympicsq"
+},
+"19834": {
+"nom": "Club Friendly",
+"slug": "club.friendly"
+},
+"19868": {
+"nom": "NWSL Challenge Cup",
+"slug": "usa.nwsl.cup"
+},
+"19871": {
+"nom": "German Bundesliga 2. Promotion/Relegation Playoffs",
+"slug": "ger.2.promotion.relegation"
+},
+"19874": {
+"nom": "UEFA Champions League Qualifying",
+"slug": "uefa.champions_qual"
+},
+"19887": {
+"nom": "UEFA Europa League Qualifying",
+"slug": "uefa.europa_qual"
+},
+"19915": {
+"nom": "USL League One",
+"slug": "usa.usl.l1"
+},
+"19945": {
+"nom": "Dutch Vrouwen Eredivisie",
+"slug": "ned.w.1"
+},
+"19948": {
+"nom": "Chinese Super League Promotion/Relegation Playoffs",
+"slug": "chn.1.promotion.relegation"
+},
+"19968": {
+"nom": "Swedish Allsvenskan Promotion/Relegation Playoffs",
+"slug": "swe.1.promotion.relegation"
+},
+"19989": {
+"nom": "Norwegian Eliteserien Promotion/Relegation Playoffs",
+"slug": "nor.1.promotion.relegation"
+},
+"20114": {
+"nom": "UEFA European Under-21 Championship Qualifying",
+"slug": "uefa.euro_u21_qual"
+},
+"20115": {
+"nom": "Dutch KNVB Beker Vrouwen",
+"slug": "ned.w.knvb_cup"
+},
+"20116": {
+"nom": "Belgian Pro League Promotion/Relegation Playoffs",
+"slug": "bel.promotion.relegation"
+},
+"20132": {
+"nom": "Under-21 International Friendly",
+"slug": "fifa.friendly_u21"
+},
+"20133": {
+"nom": "Scottish Premiership Promotion/Relegation Playoffs",
+"slug": "sco.1.promotion.relegation"
+},
+"20134": {
+"nom": "Scottish Championship Promotion/Relegation Playoffs",
+"slug": "sco.2.promotion.relegation"
+},
+"20159": {
+"nom": "French Ligue 1 Promotion/Relegation Playoffs",
+"slug": "fra.1.promotion.relegation"
+},
+"20186": {
+"nom": "Portuguese Primeira Liga Promotion/Relegation Playoffs",
+"slug": "por.1.promotion.relegation"
+},
+"20219": {
+"nom": "AFC Asian Cup",
+"slug": "afc.asian.cup"
+},
+"20220": {
+"nom": "COSAFA Cup",
+"slug": "caf.cosafa"
+},
+"20221": {
+"nom": "UEFA Conference League Qualifying",
+"slug": "uefa.europa.conf_qual"
+},
+"20226": {
+"nom": "English Women's FA Cup",
+"slug": "eng.w.fa"
+},
+"20296": {
+"nom": "UEFA Conference League",
+"slug": "uefa.europa.conf"
+},
+"20381": {
+"nom": "Spanish Copa de la Reina",
+"slug": "esp.copa_de_la_reina"
+},
+"20524": {
+"nom": "Chilean Primera División Promotion/Relegation Playoffs",
+"slug": "chi.1.promotion.relegation"
+},
+"20525": {
+"nom": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
+"slug": "bol.ply.rel"
+},
+"20526": {
+"nom": "Paraguayan Supercopa",
+"slug": "par.1.supercopa"
+},
+"20566": {
+"nom": "Arnold Clark Cup",
+"slug": "global.arnold.clark_cup"
+},
+"20571": {
+"nom": "Pinatar Cup",
+"slug": "global.pinatar_cup"
+},
+"20649": {
+"nom": "FIFA Women's World Cup Qualifying - UEFA",
+"slug": "fifa.wworldq.uefa"
+},
+"20703": {
+"nom": "Copa América Femenina",
+"slug": "conmebol.america.femenina"
+},
+"20704": {
+"nom": "CONMEBOL-UEFA Cup of Champions",
+"slug": "global.finalissima"
+},
+"20731": {
+"nom": "Russian Premier League Relegation/Promotion Playoffs",
+"slug": "rus.1.promotion.relegation"
+},
+"20798": {
+"nom": "Dutch Tweede Divisie Promotion/Relegation Playoffs",
+"slug": "ned.3.promotion.relegation"
+},
+"20865": {
+"nom": "FIFA Under-17 Women's World Cup",
+"slug": "fifa.wworld.u17"
+},
+"20922": {
+"nom": "Taca de Portugal",
+"slug": "por.taca.portugal"
+},
+"20955": {
+"nom": "French Première Ligue",
+"slug": "fra.w.1"
+},
+"20956": {
+"nom": "Spanish Liga F",
+"slug": "esp.w.1"
+},
+"21191": {
+"nom": "CONMEBOL-UEFA Women's Cup of Champions",
+"slug": "global.w.finalissima"
+},
+"21211": {
+"nom": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+"slug": "fifa.wwcq.ply"
+},
+"21231": {
+"nom": "Saudi Pro League",
+"slug": "ksa.1"
+},
+"21597": {
+"nom": "CONMEBOL-UEFA Club Challenge",
+"slug": "global.club_challenge"
+},
+"22057": {
+"nom": "Saudi King's Cup",
+"slug": "ksa.kings.cup"
+},
+"22059": {
+"nom": "USL Cup",
+"slug": "usa.usl.l1.cup"
+},
+"22060": {
+"nom": "Concacaf W Gold Cup",
+"slug": "concacaf.w.gold"
+},
+"2265": {
+"nom": "Brazilian Campeonato Carioca",
+"slug": "bra.camp.carioca"
+},
+"2272": {
+"nom": "Brazilian Campeonato Gaucho",
+"slug": "bra.camp.gaucho"
+},
+"22781": {
+"nom": "CONMEBOL-UEFA U20 Intercontinental Cup",
+"slug": "global.u20.intercontinental_cup"
+},
+"22902": {
+"nom": "FIFA Intercontinental Cup",
+"slug": "fifa.intercontinental_cup"
+},
+"22946": {
+"nom": "Concacaf W Champions Cup",
+"slug": "concacaf.w.champions_cup"
+},
+"22947": {
+"nom": "Concacaf Central American Cup",
+"slug": "concacaf.central.american.cup"
+},
+"23088": {
+"nom": "UEFA Women's Nations League",
+"slug": "uefa.w.nations"
+},
+"23107": {
+"nom": "Arabian Gulf Cup",
+"slug": "global.gulf_cup"
+},
+"23284": {
+"nom": "Copa Bolivia",
+"slug": "bol.copa"
+},
+"23286": {
+"nom": "Northern Super League",
+"slug": "can.w.nsl"
+},
+"23348": {
+"nom": "Argentine Supercopa Internacional",
+"slug": "arg.supercopa.internacional"
+},
+"23390": {
+"nom": "English WSL Players Cup",
+"slug": "eng.w.league_cup"
+},
+"23449": {
+"nom": "FIFA World Cup Qualifying - Playoff Tournament",
+"slug": "fifa.wcq.ply"
+},
+"23480": {
+"nom": "English FA Cup Qualifying",
+"slug": "eng.fa_qual"
+},
+"23523": {
+"nom": "Women's Africa Cup of Nations",
+"slug": "caf.w.nations"
+},
+"23537": {
+"nom": "AFC Women's Asian Cup",
+"slug": "afc.w.asian.cup"
+},
+"23541": {
+"nom": "Mexican Liga BBVA MX Femenil",
+"slug": "mex.w.1"
+},
+"23633": {
+"nom": "USL Super League",
+"slug": "usa.w.usl.1"
+},
+"2391": {
+"nom": "CAF Champions League",
+"slug": "caf.champions"
+},
+"2395": {
+"nom": "UEFA Nations League",
+"slug": "uefa.nations"
+},
+"24079": {
+"nom": "UEFA Women's Europa Cup",
+"slug": "uefa.w.europa"
+},
+"24081": {
+"nom": "FIFA Women's Champions Cup",
+"slug": "fifa.w.champions_cup"
+},
+"24405": {
+"nom": "English Women's Super League Promotion/Relegation Playoff",
+"slug": "eng.w.promotion.relegation"
+},
+"24452": {
+"nom": "AFC Champions League Elite Qualifying",
+"slug": "afc.champions_qual"
+},
+"24455": {
+"nom": "AFC Champions League Two Qualifying",
+"slug": "afc.cup_qual"
+},
+"24457": {
+"nom": "Scottish Cup Qualifying",
+"slug": "sco.tennents_qual"
+},
+"24458": {
+"nom": "UEFA Women's Champions League Qualifying",
+"slug": "uefa.wchampions_qual"
+},
+"2466": {
+"nom": "AFC Champions League Two",
+"slug": "afc.cup"
+},
+"3901": {
+"nom": "Belgian Pro League",
+"slug": "bel.1"
+},
+"3902": {
+"nom": "AFC Champions League Elite",
+"slug": "afc.champions"
+},
+"3903": {
+"nom": "Argentine Nacional B",
+"slug": "arg.2"
+},
+"3904": {
+"nom": "Argentine Primera B",
+"slug": "arg.3"
+},
+"3906": {
+"nom": "Australian A-League Men",
+"slug": "aus.1"
+},
+"3907": {
+"nom": "Austrian Bundesliga",
+"slug": "aut.1"
+},
+"3908": {
+"nom": "Africa Cup of Nations",
+"slug": "caf.nations"
+},
+"3911": {
+"nom": "CONCACAF U23 Tournament",
+"slug": "concacaf.u23"
+},
+"3913": {
+"nom": "Danish Superliga",
+"slug": "den.1"
+},
+"3914": {
+"nom": "English League Championship",
+"slug": "eng.2"
+},
+"3915": {
+"nom": "English League One",
+"slug": "eng.3"
+},
+"3916": {
+"nom": "English League Two",
+"slug": "eng.4"
+},
+"3917": {
+"nom": "English National League",
+"slug": "eng.5"
+},
+"3918": {
+"nom": "English FA Cup",
+"slug": "eng.fa"
+},
+"3920": {
+"nom": "English Carabao Cup",
+"slug": "eng.league_cup"
+},
+"3921": {
+"nom": "Spanish LALIGA 2",
+"slug": "esp.2"
+},
+"3922": {
+"nom": "International Friendly",
+"slug": "fifa.friendly"
+},
+"3923": {
+"nom": "Women's International Friendly",
+"slug": "fifa.friendly.w"
+},
+"3924": {
+"nom": "Men's Olympic Soccer Tournament",
+"slug": "fifa.olympics"
+},
+"3925": {
+"nom": "Women's Olympic Soccer Tournament",
+"slug": "fifa.w.olympics"
+},
+"3926": {
+"nom": "French Ligue 2",
+"slug": "fra.2"
+},
+"3927": {
+"nom": "German 2. Bundesliga",
+"slug": "ger.2"
+},
+"3928": {
+"nom": "Guatemalan Liga Nacional",
+"slug": "gua.1"
+},
+"3929": {
+"nom": "Honduran Liga Nacional",
+"slug": "hon.1"
+},
+"3931": {
+"nom": "Italian Serie B",
+"slug": "ita.2"
+},
+"3932": {
+"nom": "Mexican Liga de Expansión MX",
+"slug": "mex.2"
+},
+"3933": {
+"nom": "Dutch Keuken Kampioen Divisie",
+"slug": "ned.2"
+},
+"3934": {
+"nom": "Paraguayan Primera División",
+"slug": "par.1"
+},
+"3937": {
+"nom": "South African Premiership",
+"slug": "rsa.1"
+},
+"3939": {
+"nom": "Russian Premier League",
+"slug": "rus.1"
+},
+"3940": {
+"nom": "Scottish Championship",
+"slug": "sco.2"
+},
+"3943": {
+"nom": "Salvadoran Primera Division",
+"slug": "slv.1"
+},
+"3945": {
+"nom": "Swedish Allsvenskan",
+"slug": "swe.1"
+},
+"3946": {
+"nom": "Turkish Super Lig",
+"slug": "tur.1"
+},
+"3947": {
+"nom": "UEFA European Championship Qualifying",
+"slug": "uefa.euroq"
+},
+"3948": {
+"nom": "Segunda División de Uruguay",
+"slug": "uru.2"
+},
+"3949": {
+"nom": "Venezuelan Primera División",
+"slug": "ven.1"
+},
+"3951": {
+"nom": "Spanish Copa del Rey",
+"slug": "esp.copa_del_rey"
+},
+"3952": {
+"nom": "Coupe de France",
+"slug": "fra.coupe_de_france"
+},
+"3954": {
+"nom": "German Cup",
+"slug": "ger.dfb_pokal"
+},
+"3955": {
+"nom": "Greek Super League",
+"slug": "gre.1"
+},
+"3956": {
+"nom": "Coppa Italia",
+"slug": "ita.coppa_italia"
+},
+"3957": {
+"nom": "Dutch KNVB Beker",
+"slug": "ned.cup"
+},
+"3959": {
+"nom": "Scottish Cup",
+"slug": "sco.tennents"
+},
+"3960": {
+"nom": "Norwegian Eliteserien",
+"slug": "nor.1"
+},
+"4002": {
+"nom": "USL Championship",
+"slug": "usa.usl.1"
+},
+"4004": {
+"nom": "Concacaf Gold Cup",
+"slug": "concacaf.gold"
+},
+"4005": {
+"nom": "Costa Rican Primera Division",
+"slug": "crc.1"
+},
+"4007": {
+"nom": "Brazilian Serie B",
+"slug": "bra.2"
+},
+"5329": {
+"nom": "English FA Community Shield",
+"slug": "eng.charity"
+},
+"5330": {
+"nom": "Scottish League Cup",
+"slug": "sco.cis"
+},
+"5331": {
+"nom": "Scottish League Challenge Cup",
+"slug": "sco.challenge"
+},
+"5337": {
+"nom": "U.S. Open Cup",
+"slug": "usa.open"
+},
+"5342": {
+"nom": "Concacaf Women's Olympic Qualifying",
+"slug": "fifa.w.concacaf.olympicsq"
+},
+"5454": {
+"nom": "CONMEBOL Sudamericana",
+"slug": "conmebol.sudamericana"
+},
+"5462": {
+"nom": "UEFA Super Cup",
+"slug": "uefa.super_cup"
+},
+"5487": {
+"nom": "NCAA Men's Soccer",
+"slug": "usa.ncaa.m.1"
+},
+"5499": {
+"nom": "NCAA Women's Soccer",
+"slug": "usa.ncaa.w.1"
+},
+"5501": {
+"nom": "FIFA Club World Cup",
+"slug": "fifa.cwc"
+},
+"5662": {
+"nom": "AFC Asian Cup Qualifiers",
+"slug": "afc.cupq"
+},
+"5672": {
+"nom": "ASEAN Championship",
+"slug": "aff.championship"
+},
+"5692": {
+"nom": "CONCACAF Champions Cup",
+"slug": "concacaf.champions_cup"
+},
+"5693": {
+"nom": "UEFA European Under-21 Championship",
+"slug": "uefa.euro_u21"
+},
+"5694": {
+"nom": "FIFA Under-20 World Cup",
+"slug": "fifa.world.u20"
+},
+"5697": {
+"nom": "FIFA Under-17 World Cup",
+"slug": "fifa.world.u17"
+},
+"5698": {
+"nom": "UEFA European Under-19 Championship",
+"slug": "uefa.euro.u19"
+},
+"5699": {
+"nom": "Concacaf Champions Cup",
+"slug": "concacaf.champions"
+},
+"606": {
+"nom": "FIFA World Cup",
+"slug": "fifa.world"
+},
+"620": {
+"nom": "Bolivian Liga Profesional",
+"slug": "bol.1"
+},
+"630": {
+"nom": "Brazilian Serie A",
+"slug": "bra.1"
+},
+"640": {
+"nom": "Chilean Primera División",
+"slug": "chi.1"
+},
+"650": {
+"nom": "Colombian Primera A",
+"slug": "col.1"
+},
+"660": {
+"nom": "LigaPro Ecuador",
+"slug": "ecu.1"
+},
+"670": {
+"nom": "Peruvian Liga 1",
+"slug": "per.1"
+},
+"680": {
+"nom": "Liga AUF Uruguaya",
+"slug": "uru.1"
+},
+"700": {
+"nom": "English Premier League",
+"slug": "eng.1"
+},
+"710": {
+"nom": "French Ligue 1",
+"slug": "fra.1"
+},
+"715": {
+"nom": "Portuguese Primeira Liga",
+"slug": "por.1"
+},
+"720": {
+"nom": "German Bundesliga",
+"slug": "ger.1"
+},
+"725": {
+"nom": "Dutch Eredivisie",
+"slug": "ned.1"
+},
+"730": {
+"nom": "Italian Serie A",
+"slug": "ita.1"
+},
+"735": {
+"nom": "Scottish Premiership",
+"slug": "sco.1"
+},
+"740": {
+"nom": "Spanish LALIGA",
+"slug": "esp.1"
+},
+"745": {
+"nom": "Argentine Liga Profesional de Fútbol",
+"slug": "arg.1"
+},
+"750": {
+"nom": "Japanese J.League",
+"slug": "jpn.1"
+},
+"760": {
+"nom": "Mexican Liga BBVA MX",
+"slug": "mex.1"
+},
+"770": {
+"nom": "MLS",
+"slug": "usa.1"
+},
+"775": {
+"nom": "UEFA Champions League",
+"slug": "uefa.champions"
+},
+"776": {
+"nom": "UEFA Europa League",
+"slug": "uefa.europa"
+},
+"780": {
+"nom": "Copa América",
+"slug": "conmebol.america"
+},
+"781": {
+"nom": "UEFA European Championship",
+"slug": "uefa.euro"
+},
+"782": {
+"nom": "Intercontinental Cup (India)",
+"slug": "fifa.intercontinental.cup"
+},
+"783": {
+"nom": "CONMEBOL Libertadores",
+"slug": "conmebol.libertadores"
+},
+"786": {
+"nom": "FIFA World Cup Qualifying - UEFA",
+"slug": "fifa.worldq.uefa"
+},
+"787": {
+"nom": "FIFA World Cup Qualifying - CONMEBOL",
+"slug": "fifa.worldq.conmebol"
+},
+"788": {
+"nom": "FIFA World Cup Qualifying - Concacaf",
+"slug": "fifa.worldq.concacaf"
+},
+"789": {
+"nom": "FIFA World Cup Qualifying - AFC",
+"slug": "fifa.worldq.afc"
+},
+"790": {
+"nom": "FIFA World Cup Qualifying - CAF",
+"slug": "fifa.worldq.caf"
+},
+"792": {
+"nom": "FIFA World Cup Qualifying - OFC",
+"slug": "fifa.worldq.ofc"
+},
+"795": {
+"nom": "FIFA Women's World Cup",
+"slug": "fifa.wwc"
+},
+"8097": {
+"nom": "English Women's Super League",
+"slug": "eng.w.1"
+},
+"8101": {
+"nom": "German Supercup",
+"slug": "ger.super_cup"
+},
+"8102": {
+"nom": "Spanish Supercopa",
+"slug": "esp.super_cup"
+},
+"8103": {
+"nom": "Italian Supercoppa",
+"slug": "ita.super_cup"
+},
+"8107": {
+"nom": "Copa Argentina",
+"slug": "arg.copa"
+},
+"8207": {
+"nom": "Brazilian Campeonato Paulista",
+"slug": "bra.camp.paulista"
+},
+"8301": {
+"nom": "NWSL",
+"slug": "usa.nwsl"
+},
+"8304": {
+"nom": "German Bundesliga Promotion/Relegation Playoff",
+"slug": "ger.playoff.relegation"
+},
+"8305": {
+"nom": "Dutch Eredivisie Promotion/Relegation Playoffs",
+"slug": "ned.playoff.relegation"
+},
+"8306": {
+"nom": "Copa do Brasil",
+"slug": "bra.copa_do_brazil"
+},
+"8312": {
+"nom": "Copa Chile",
+"slug": "chi.copa_chi"
+},
+"8313": {
+"nom": "Copa Colombia",
+"slug": "col.copa"
+},
+"8315": {
+"nom": "Africa Cup of Nations Qualifying",
+"slug": "caf.nations_qual"
+},
+"8316": {
+"nom": "Indian Super League",
+"slug": "ind.1"
+},
+"8333": {
+"nom": "CONMEBOL Recopa",
+"slug": "conmebol.recopa"
+},
+"8346": {
+"nom": "Argentine Supercopa",
+"slug": "arg.supercopa"
+},
+"8357": {
+"nom": "French Trophee des Champions",
+"slug": "fra.super_cup"
+},
+"8360": {
+"nom": "Concacaf Cup",
+"slug": "concacaf.confederations_playoff"
+},
+"8364": {
+"nom": "Chilean Supercopa",
+"slug": "chi.super_cup"
+},
+"8365": {
+"nom": "African Nations Championship",
+"slug": "caf.championship"
+},
+"8376": {
+"nom": "Chinese Super League",
+"slug": "chn.1"
+}
+}

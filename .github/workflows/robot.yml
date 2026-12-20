@@ -1,0 +1,53 @@
+name: robot
+
+# Heures en GMT (= Abidjan). GitHub peut décaler un passage de quelques minutes.
+on:
+  schedule:
+    - cron: '25 9 * * *'     # scan du matin
+    - cron: '7 10-21 * * *'  # mise à jour des cotes toutes les heures
+    - cron: '12 23 * * *'    # résultats du soir
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: robot
+  cancel-in-progress: false
+
+jobs:
+  calcul:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy cryptography
+      - name: Collecte, calcul et chiffrement
+        env:
+          APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
+        run: python moteur/run.py --site site --archive archive
+      - name: Sauvegarde de l'archive chiffrée
+        run: |
+          git config user.name "robot-paris"
+          git config user.email "robot-paris@users.noreply.github.com"
+          git add archive
+          git diff --cached --quiet || git commit -m "Archive $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || (git pull --rebase && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  publication:
+    needs: calcul
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v4

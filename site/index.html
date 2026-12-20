@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f5132">
+<meta name="robots" content="noindex, nofollow">
+<title>Paris de valeur</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="connexion" class="ecran">
+  <div class="carte-connexion">
+    <h1>Paris de valeur</h1>
+    <p class="discret">Accès réservé. Entre ton mot de passe.</p>
+    <form id="form-mdp">
+      <input id="mdp" type="password" autocomplete="current-password" placeholder="Mot de passe" required>
+      <label class="case"><input id="souvenir" type="checkbox" checked> Se souvenir sur ce téléphone</label>
+      <button type="submit" class="btn-principal">Ouvrir</button>
+      <p id="erreur-mdp" class="erreur" hidden></p>
+    </form>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <div>
+      <h1>Paris de valeur</h1>
+      <p id="maj" class="discret"></p>
+    </div>
+    <button id="btn-actualiser" class="btn-icone" aria-label="Actualiser">↻</button>
+  </header>
+
+  <main>
+    <section id="onglet-matchs" class="onglet">
+      <div class="rappel">Ne joue que si la cote 1xBet est <b>au moins égale à la cote mini</b>. Aucun pari n'est garanti : mise fixe et petite.</div>
+      <div id="valeurs-trouvees"></div>
+      <div class="barre">
+        <div class="segments" id="choix-jour"></div>
+      </div>
+      <div class="barre">
+        <div class="segments" id="filtres">
+          <button data-f="tous" class="actif">Tous</button>
+          <button data-f="top">Grands champ.</button>
+          <button data-f="saisis">Cotes saisies</button>
+        </div>
+      </div>
+      <input id="recherche" type="search" placeholder="Rechercher une équipe ou un championnat">
+      <div id="liste-matchs"></div>
+    </section>
+
+    <section id="onglet-ticket" class="onglet" hidden>
+      <h2>Mon ticket</h2>
+      <div id="ticket"></div>
+      <h2>Suggestions (paris de valeur uniquement)</h2>
+      <div id="suggestions"></div>
+    </section>
+
+    <section id="onglet-paris" class="onglet" hidden>
+      <h2>Bilan</h2>
+      <div id="bilan"></div>
+      <h2>Mes paris</h2>
+      <div id="liste-paris"></div>
+      <div class="barre">
+        <button id="btn-export" class="btn-secondaire">Exporter</button>
+        <label class="btn-secondaire">Importer<input id="import" type="file" accept="application/json" hidden></label>
+      </div>
+    </section>
+
+    <section id="onglet-reglages" class="onglet" hidden>
+      <h2>Réglages</h2>
+      <label class="champ">Mise par pari (FCFA)
+        <input id="unite" type="number" inputmode="numeric" min="0" step="100">
+      </label>
+      <label class="champ">Cote maximum par jambe dans les suggestions
+        <input id="cote-max" inputmode="decimal">
+      </label>
+      <button id="btn-effacer-cotes" class="btn-secondaire">Effacer les cotes saisies</button>
+      <button id="btn-deconnexion" class="btn-secondaire">Se déconnecter</button>
+      <h2>Comment ça marche</h2>
+      <div class="aide">
+        <p><b>Proba juste</b> : chance réelle estimée à partir des cotes de tout le marché, sans la marge des bookmakers (calibrée sur 56 618 matchs).</p>
+        <p><b>Cote mini</b> : cote juste + une marge de sécurité de 2 à 4 %. En dessous, le pari perd de l'argent à long terme, même s'il passe souvent.</p>
+        <p><b>✅ Valeur</b> : la cote 1xBet que tu as saisie est au moins égale à la cote mini. C'est le seul cas où parier rapporte à long terme.</p>
+        <p><b>Source</b> : « Moyenne » = moyenne d'une dizaine de bookmakers (la plus fiable) ; « DK » = DraftKings seul (marge de sécurité plus grande).</p>
+        <p><b>Combinés</b> : uniquement avec des jambes ✅, une seule par match, 4 jambes au maximum.</p>
+        <p>Attendu réaliste : +2 à +6 % sur un grand nombre de paris, avec des séries de pertes. Les jours sans valeur, on ne joue pas.</p>
+      </div>
+    </section>
+  </main>
+
+  <nav>
+    <button data-o="matchs" class="actif"><span>⚽</span>Matchs</button>
+    <button data-o="ticket"><span>🎫</span>Ticket <b id="nb-ticket"></b></button>
+    <button data-o="paris"><span>📒</span>Mes paris</button>
+    <button data-o="reglages"><span>⚙️</span>Réglages</button>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
